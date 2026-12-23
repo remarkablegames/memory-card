@@ -17,7 +17,7 @@
   "homepage": "https://remarkablegames.org/memory-card/",
   "dependencies": {
     "phaser": "4.3.0",
-    "phaser-jsx": "1.0.0"
+    "phaser-jsx": "1.1.0"
   },
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
